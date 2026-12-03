@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pragathi Dadigamuwa | Buyer &amp; Procurement Portfolio</title>
+<meta name="description" content="Procurement and supply coordination portfolio: purchase order approval, invoice reconciliation, supplier follow-up, inventory control, demand forecasting and open-to-buy planning in manufacturing and New Zealand retail.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#203D4C; --navy-2:#2C5366; --ink:#1B2530; --muted:#5B6874; --line:#E2E7EB;
+    --bg:#F6F8F9; --card:#FFFFFF; --accent:#E0912F; --accent-soft:#FDF3E6; --ok:#2F7D5B; --ok-soft:#E8F4EE;
+    --bad:#B4432F; --bad-soft:#FBECE8; --warn:#9A6A12; --warn-soft:#FCF4DF;
+    --radius:14px; --shadow:0 1px 2px rgba(16,32,45,.05),0 6px 20px rgba(16,32,45,.06);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Manrope,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+  a{color:var(--navy-2)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:20;background:rgba(246,248,249,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  .brand{font-weight:800;color:var(--navy);text-decoration:none;letter-spacing:.2px}
+  .links{display:flex;gap:22px}
+  .links a{text-decoration:none;color:var(--muted);font-weight:600;font-size:14px}
+  .links a:hover{color:var(--navy)}
+
+  /* hero */
+  header.hero{background:linear-gradient(160deg,var(--navy) 0%,#17303C 100%);color:#fff;padding:72px 0 56px}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;color:#F6C88A;margin-bottom:14px}
+  .hero h1{font-size:clamp(34px,5vw,54px);line-height:1.08;margin:0 0 14px;font-weight:800;letter-spacing:-.5px}
+  .hero p.lead{font-size:clamp(17px,2vw,20px);max-width:760px;color:#D6E2E8;margin:0 0 28px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none;font-size:15px}
+  .btn.primary{background:var(--accent);color:#1B1206}
+  .btn.ghost{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+  .btn:hover{filter:brightness(1.06)}
+  .meta{margin-top:22px;font-size:14px;color:#AFC3CD}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+  .stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);padding:18px}
+  .stat b{display:block;font-size:30px;line-height:1.1;color:#fff}
+  .stat span{font-size:14px;color:#C5D4DB}
+
+  /* disclosure strip */
+  .disclose{background:var(--accent-soft);border-bottom:1px solid #F3DDBF}
+  .disclose .wrap{display:flex;gap:14px;align-items:flex-start;padding-top:16px;padding-bottom:16px;font-size:14.5px}
+  .disclose b{color:#7A4A0E}
+  .disclose .pill{flex:none;margin-top:2px}
+
+  /* sections */
+  section{padding:72px 0}
+  section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .kicker{font-size:13px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--accent)}
+  h2{font-size:clamp(26px,3.2vw,36px);line-height:1.15;margin:8px 0 12px;color:var(--navy);letter-spacing:-.3px}
+  h3{font-size:20px;margin:0 0 8px;color:var(--navy)}
+  .intro{max-width:760px;color:var(--muted);font-size:17px;margin:0 0 36px}
+
+  /* fit grid */
+  .fit{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+  .fit .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+  .req{font-size:13px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.8px;margin-bottom:6px}
+  .card p{margin:0;color:var(--ink)}
+  .tag{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;color:var(--ok);background:var(--ok-soft);padding:4px 10px;border-radius:999px;text-decoration:none}
+
+  /* process flow */
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:8px 0 36px;counter-reset:step}
+  .step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 18px 18px;box-shadow:var(--shadow)}
+  .step::before{counter-increment:step;content:counter(step);position:absolute;top:-14px;left:18px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center}
+  .step b{display:block;color:var(--navy);margin:6px 0 4px}
+  .step span{font-size:14.5px;color:var(--muted)}
+  .step.key{border-color:var(--accent);background:var(--accent-soft)}
+  .step.key::before{background:var(--accent);color:#1B1206}
+
+  .quote{border-left:4px solid var(--accent);background:var(--accent-soft);padding:16px 20px;border-radius:0 10px 10px 0;margin:0 0 28px;max-width:820px}
+  .quote p{margin:0;font-weight:600;color:var(--ink)}
+  .quote small{display:block;margin-top:6px;color:var(--muted)}
+
+  /* example documents */
+  .examples{display:grid;gap:22px}
+  .examples.two-col{grid-template-columns:repeat(2,1fr)}
+  .doc{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+  section.alt .doc{background:#FCFDFD}
+  .doc-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px;background:#F0F4F6;border-bottom:1px solid var(--line)}
+  .doc-head .doc-type{font-size:12.5px;font-weight:800;letter-spacing:.9px;text-transform:uppercase;color:var(--navy-2)}
+  .ex-label{flex:none;font-size:11.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:#7A4A0E;background:var(--accent-soft);border:1px solid #F0D3A8;padding:2px 8px;border-radius:999px}
+  .doc-body{padding:18px}
+  .doc-body .ref{font-size:13.5px;color:var(--muted);margin:0 0 12px}
+  .doc-body .ref b{color:var(--ink)}
+  .doc-foot{margin-top:auto;padding:14px 18px 16px;border-top:1px solid var(--line);font-size:14.5px;color:var(--muted)}
+  .doc-foot b{display:block;color:var(--ink);font-size:15.5px;margin-bottom:3px}
+
+  .tbl-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:11.5px;text-transform:uppercase;letter-spacing:.6px;color:var(--muted);font-weight:800;background:#F8FAFB;white-space:nowrap}
+  td.nw{white-space:nowrap}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  tr.flag td{background:var(--bad-soft)}
+  tr.warnrow td{background:var(--warn-soft)}
+  tr.total td{font-weight:800;border-top:2px solid var(--ink);border-bottom:0}
+  td.hl{color:var(--bad);font-weight:800}
+  td.good{color:var(--ok);font-weight:800}
+
+  .pill{display:inline-block;font-size:11.5px;font-weight:800;padding:2px 8px;border-radius:999px;white-space:nowrap}
+  .pill.ok{color:var(--ok);background:var(--ok-soft)}
+  .pill.bad{color:var(--bad);background:var(--bad-soft)}
+  .pill.warn{color:var(--warn);background:var(--warn-soft)}
+  .pill.info{color:var(--navy-2);background:#E6EEF2}
+
+  /* email mock */
+  .email{font-size:14px}
+  .email .hdr{display:grid;grid-template-columns:64px 1fr;row-gap:3px;padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid var(--line);color:var(--muted)}
+  .email .hdr span:nth-child(even){color:var(--ink);font-weight:600}
+  .email p{margin:0 0 10px}
+  .email ul{margin:0 0 10px;padding-left:20px}
+  .email li{margin-bottom:4px}
+
+  /* checklist */
+  ul.check{list-style:none;padding:0;margin:0;font-size:14px}
+  ul.check li{display:grid;grid-template-columns:26px 1fr;gap:6px;padding:9px 0;border-bottom:1px solid var(--line)}
+  ul.check li:last-child{border-bottom:0}
+  .mk{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;margin-top:1px}
+  .mk.y{background:var(--ok-soft);color:var(--ok)}
+  .mk.x{background:var(--bad-soft);color:var(--bad)}
+  ul.check small{display:block;color:var(--muted)}
+
+  /* bar chart */
+  .bars{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:end;height:250px;padding:10px 6px 0;border-bottom:2px solid var(--ink)}
+  .bar{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+  .bar i{display:block;width:62%;max-width:56px;background:var(--navy-2);border-radius:6px 6px 0 0}
+  .bar i.last{background:var(--ok)}
+  .bar b{font-size:14px;margin-bottom:4px}
+  .bar-labels{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:6px 6px 0;font-size:12.5px;color:var(--muted);text-align:center}
+
+  .two{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+  ul.ticks{list-style:none;padding:0;margin:0}
+  ul.ticks li{position:relative;padding-left:30px;margin:0 0 12px}
+  ul.ticks li::before{content:"";position:absolute;left:0;top:6px;width:18px;height:18px;border-radius:50%;background:var(--ok-soft);border:2px solid var(--ok)}
+  ul.ticks li::after{content:"";position:absolute;left:6px;top:10px;width:5px;height:8px;border:solid var(--ok);border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .side-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+  .side-card p{color:var(--muted);margin:0}
+  h3.sub{margin:52px 0 6px}
+  p.subintro{max-width:760px;color:var(--muted);margin:0 0 22px}
+
+  /* forecast & buy plan */
+  .ex-label.real{color:var(--ok);background:var(--ok-soft);border-color:#BFDDCC}
+  .findings{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 0 28px}
+  .finding{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+  .finding b{display:block;font-size:28px;line-height:1.1;color:var(--navy);font-variant-numeric:tabular-nums}
+  .finding b.neg{color:var(--bad)}
+  .finding span{display:block;font-weight:800;margin:8px 0 2px;color:var(--ink)}
+  .finding small{display:block;color:var(--muted);font-size:13.5px;line-height:1.5}
+  .bar i.best{background:var(--ok)}
+  tr.bestrow td{background:var(--ok-soft);font-weight:800}
+  .otb-total{font-size:13.5px;color:var(--muted);margin:0 0 8px}
+  .otb-total b{color:var(--ink);font-size:22px;display:block;line-height:1.2}
+  .otb-bar{display:flex;height:38px;border-radius:8px;overflow:hidden;margin:0 0 14px}
+  .otb-bar i{display:flex;align-items:center;padding:0 12px;font-style:normal;font-size:13px;font-weight:800;white-space:nowrap}
+  .otb-bar i.spent{background:var(--navy-2);color:#fff}
+  .otb-bar i.held{background:var(--accent);color:#1B1206}
+  .otb-keys{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .otb-keys div{background:#F8FAFB;border:1px solid var(--line);border-radius:10px;padding:12px}
+  .otb-keys b{display:block;font-size:19px;color:var(--navy);font-variant-numeric:tabular-nums}
+  .otb-keys span{font-size:13px;color:var(--muted)}
+  ul.plan{list-style:none;padding:0;margin:0;font-size:14px}
+  ul.plan li{display:grid;grid-template-columns:104px 1fr;gap:10px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line)}
+  ul.plan li:last-child{border-bottom:0}
+  ul.plan .pill{justify-self:start;margin-top:2px}
+  ul.plan small{display:block;color:var(--muted)}
+  .assume{font-size:13px;color:var(--muted);margin:22px 0 0;max-width:880px}
+  .see-work{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:26px}
+  .see-work span{font-size:14.5px;color:var(--muted)}
+
+  .edu{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .edu .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+  .edu .card small{color:var(--muted);font-weight:600}
+
+  footer{background:var(--navy);color:#D6E2E8;padding:56px 0}
+  footer h2{color:#fff}
+  footer a{color:#F6C88A}
+
+  @media (max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .flow{grid-template-columns:repeat(2,1fr);row-gap:26px}
+    .two,.examples.two-col,.edu{grid-template-columns:1fr}
+    .findings{grid-template-columns:repeat(2,1fr)}
+    .links{display:none}
+  }
+  @media (max-width:520px){
+    .findings,.otb-keys{grid-template-columns:1fr}
+    ul.plan li{grid-template-columns:1fr;gap:4px}
+    .hero h1 br{display:none}
+    .flow{grid-template-columns:1fr}
+    section{padding:56px 0}
+    .doc-head{flex-wrap:wrap}
+  }
+  @media print{
+    nav{display:none}
+    .doc,.card,.step{box-shadow:none;break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Pragathi Dadigamuwa</a>
+    <div class="links">
+      <a href="#fit">Role fit</a>
+      <a href="#invoices">Invoices &amp; receiving</a>
+      <a href="#stock">Stock control</a>
+      <a href="#suppliers">Suppliers</a>
+      <a href="#brandix">Manufacturing</a>
+      <a href="#buyplan">Buy plan</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow">Buyer · Procurement · Supplier &amp; Order Coordination</span>
+    <h1>I catch the order errors<br>before they cost money.</h1>
+    <p class="lead">Procurement and supply coordinator with experience approving purchase orders in apparel manufacturing and reconciling supplier invoices against deliveries in New Zealand retail. This page shows how I work, using worked examples of the checks, trackers and supplier emails I've used on the job.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:pragathidadigamuwa15@gmail.com">Email me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/pragathi-dadigamuwa" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="meta">Auckland, New Zealand · Unrestricted work rights (Post-Study Work Visa to Oct 2029) · Available immediately</div>
+
+    <div class="stats">
+      <div class="stat"><b>1,000+</b><span>online orders tracked through to dispatch</span></div>
+      <div class="stat"><b>200+</b><span>product lines counted and reconciled in stocktakes</span></div>
+      <div class="stat"><b>50+</b><span>trim and packaging POs approved a week at Brandix</span></div>
+      <div class="stat"><b>10,000+</b><span>units in production orders for 30+ styles</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="disclose">
+  <div class="wrap">
+    <span class="pill warn">Example</span>
+    <div><b>About the examples on this page:</b> the responsibilities and results described are from my real roles. The documents shown are <b>hypothetical</b>: they use invented suppliers, products, PO numbers and figures to show my method, because the originals belong to my employers and their customers. The <a href="#buyplan">forecast &amp; buy plan project</a> is the exception: it's built from public retail sales data.</div>
+  </div>
+</div>
+
+<!-- ROLE FIT -->
+<section id="fit">
+  <div class="wrap">
+    <span class="kicker">Role fit</span>
+    <h2>What a buyer needs, and where I've done it</h2>
+    <p class="intro">Each card takes one responsibility from a typical Buyer role and links to a worked example further down this page.</p>
+    <div class="fit">
+      <div class="card">
+        <div class="req">Raise, monitor &amp; process POs</div>
+        <p>At Brandix I was the approval checkpoint for PLM-generated purchase orders for labels, hang tags and packaging, approving 50+ a week. I cross-checked every item before confirming it for ordering, and no trim order proceeded without my sign-off.</p>
+        <a class="tag" href="#po-check">Example: PO cross-check</a>
+      </div>
+      <div class="card">
+        <div class="req">Resolve invoice discrepancies</div>
+        <p>At Big Barrel I checked supplier invoices line by line against what actually arrived. When something didn't match, I flagged it to the warehouse and supplier before the invoice was posted.</p>
+        <a class="tag" href="#three-way">Example: three-way match</a>
+      </div>
+      <div class="card">
+        <div class="req">Follow up suppliers on lead times</div>
+        <p>I've followed up lead times and delivery dates with 10+ suppliers in manufacturing. In retail I worked with supplier representatives from Lion, Suntory Oceania, Hancock, Asahi and Mission.</p>
+        <a class="tag" href="#open-orders">Example: open-order tracker</a>
+      </div>
+      <div class="card">
+        <div class="req">Quotes, MOQs &amp; cost control</div>
+        <p>I compared 2–3 supplier quotations in Excel against target cost and negotiated MOQs, lead times and delivery schedules, not just price. Most revised label quotes came in at or under target cost.</p>
+        <a class="tag" href="#quotes">Example: quote comparison</a>
+      </div>
+      <div class="card">
+        <div class="req">Accuracy with high-volume data</div>
+        <p>I ran stocktakes across 200+ product lines in POSperfect, matched physical counts to the system and corrected the variances. Discrepancies fell over successive stocktakes after I changed the stock process.</p>
+        <a class="tag" href="#variance">Example: stocktake variance report</a>
+      </div>
+      <div class="card">
+        <div class="req">Forecast demand &amp; plan the buy</div>
+        <p>I used sales reports and Excel pivot tables to recommend range changes and cut reorder quantities on slow sellers. I also built a 15-SKU forecast and open-to-buy plan in Excel from two years of real retail sales data.</p>
+        <a class="tag" href="#reorder">Example: reorder review</a>
+        <a class="tag" href="#buyplan">Project: forecast &amp; buy plan</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVOICES -->
+<section class="alt" id="invoices">
+  <div class="wrap">
+    <span class="kicker">Case study 1 · Big Barrel, Taradale (2026)</span>
+    <h2>From supplier delivery to posted invoice</h2>
+    <p class="intro">As Duty Manager I received stock and checked the paperwork before anything was posted for payment. This is the same control a buyer uses when matching purchase orders, deliveries and invoices.</p>
+
+    <div class="flow">
+      <div class="step"><b>Order ships</b><span>The supplier sends a shipping note that carries our PO reference.</span></div>
+      <div class="step"><b>Receive &amp; count</b><span>Physical stock is counted against the shipping note or packing slip.</span></div>
+      <div class="step key"><b>Match the invoice</b><span>I check every invoice line against what actually arrived.</span></div>
+      <div class="step"><b>Flag or post</b><span>Clean invoices go through. Discrepancies are emailed to the warehouse and supplier before posting.</span></div>
+    </div>
+
+    <div class="quote">
+      <p>"Line 23 – Jim Beam &amp; cola 18pk – charged 3, but received 2. Others good to post."</p>
+      <small>A real line from my email to the Napier warehouse team, flagging an over-charge before the invoice was posted (July 2026)</small>
+    </div>
+
+    <div class="examples">
+      <div class="doc" id="three-way">
+        <div class="doc-head"><span class="doc-type">Three-way match · PO vs packing slip vs invoice</span><span class="ex-label">Hypothetical example</span></div>
+        <div class="doc-body">
+          <p class="ref"><b>PO 4471</b> · Supplier: Harbourside Beverages Ltd · Invoice INV-20931 · Delivered Tue 14:10 · Checked by P. Dadigamuwa</p>
+          <div class="tbl-scroll">
+          <table>
+            <thead><tr><th>Line</th><th>Product</th><th class="n">PO qty</th><th class="n">Received</th><th class="n">Invoiced</th><th class="n">PO price</th><th class="n">Inv. price</th><th class="n">Queried</th><th>Result</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><td>Bourbon &amp; Cola 7% 12×330ml</td><td class="n">4</td><td class="n">4</td><td class="n">4</td><td class="n">$38.50</td><td class="n">$38.50</td><td class="n">–</td><td><span class="pill ok">Post</span></td></tr>
+              <tr class="warnrow"><td>2</td><td>Vodka Lime Soda 5% 10×250ml</td><td class="n">6</td><td class="n">6</td><td class="n">6</td><td class="n">$26.90</td><td class="n hl">$27.90</td><td class="n">$6.00</td><td><span class="pill warn">Price query</span></td></tr>
+              <tr class="flag"><td>3</td><td>Whisky &amp; Dry 7% 18×330ml</td><td class="n">3</td><td class="n hl">2</td><td class="n">3</td><td class="n">$52.00</td><td class="n">$52.00</td><td class="n">$52.00</td><td><span class="pill bad">Short delivered</span></td></tr>
+              <tr class="flag"><td>4</td><td>Gin &amp; Tonic 7% 12×330ml</td><td class="n">3</td><td class="n hl">0</td><td class="n">0</td><td class="n">$34.00</td><td class="n">–</td><td class="n">–</td><td><span class="pill bad">Not delivered</span></td></tr>
+              <tr class="flag"><td>5</td><td>Gin &amp; Tonic Zero 12×330ml</td><td class="n hl">0</td><td class="n">3</td><td class="n">3</td><td class="n">–</td><td class="n">$34.00</td><td class="n">$102.00</td><td><span class="pill bad">Not ordered</span></td></tr>
+              <tr class="total"><td></td><td colspan="6">Total held pending credit or correction</td><td class="n">$160.00</td><td></td></tr>
+            </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="doc-foot"><b>What the check shows</b>One line is clean and four are queried. Line 2 is invoiced above the agreed PO price, line 3 is billed for a pack that didn't arrive, and lines 4–5 are a substitution: the zero-sugar variant arrived instead of the ordered product. Line 1 is posted and the rest are held until the supplier corrects them.</div>
+      </div>
+
+      <div class="examples two-col">
+        <div class="doc">
+          <div class="doc-head"><span class="doc-type">Discrepancy email</span><span class="ex-label">Hypothetical example</span></div>
+          <div class="doc-body email">
+            <div class="hdr">
+              <span>To</span><span>Warehouse team; Harbourside Beverages (accounts)</span>
+              <span>Subject</span><span>INV-20931 / PO 4471: 4 lines to correct before posting</span>
+            </div>
+            <p>Hi team,</p>
+            <p>I've checked today's delivery against PO 4471 and invoice INV-20931:</p>
+            <ul>
+              <li><b>Line 2</b> – Vodka Lime Soda 10pk: invoiced at $27.90, PO price is $26.90. Please confirm the price.</li>
+              <li><b>Line 3</b> – Whisky &amp; Dry 18pk: charged 3, received 2.</li>
+              <li><b>Lines 4–5</b> – Gin &amp; Tonic 7% 12pk not received. 3 × Gin &amp; Tonic Zero arrived instead and weren't ordered. Can you arrange a pick-up or credit, and let us know when the 7% will ship?</li>
+            </ul>
+            <p>Line 1 is good to post. Signed packing slip attached.</p>
+            <p>Thanks,<br>Pragathi</p>
+          </div>
+          <div class="doc-foot"><b>Short and actionable</b>Each issue is listed by line number with what was expected, what happened and what I need back, so the supplier can raise a credit without a follow-up call.</div>
+        </div>
+
+        <div class="doc">
+          <div class="doc-head"><span class="doc-type">Credit note &amp; returns tracker</span><span class="ex-label">Hypothetical example</span></div>
+          <div class="doc-body">
+            <div class="tbl-scroll">
+            <table>
+              <thead><tr><th>Raised</th><th>Supplier</th><th>Issue</th><th class="n">Value</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td>02 Sep</td><td>Harbourside Bev.</td><td>Short delivered, 1 pack</td><td class="n">$52.00</td><td><span class="pill ok">Credit received</span></td></tr>
+                <tr><td>02 Sep</td><td>Harbourside Bev.</td><td>Price above PO</td><td class="n">$6.00</td><td><span class="pill ok">Credit received</span></td></tr>
+                <tr><td>02 Sep</td><td>Harbourside Bev.</td><td>Wrong variant, returned</td><td class="n">$102.00</td><td><span class="pill warn">Chased 09 Sep</span></td></tr>
+                <tr><td>05 Sep</td><td>Southern Cross Dist.</td><td>2 bottles broken in transit</td><td class="n">$71.80</td><td><span class="pill info">Awaiting credit</span></td></tr>
+                <tr><td>11 Sep</td><td>Kauri Wine Co.</td><td>Delivered after promo ended</td><td class="n">–</td><td><span class="pill info">Return agreed</span></td></tr>
+              </tbody>
+            </table>
+            </div>
+          </div>
+          <div class="doc-foot"><b>Nothing falls through the gap</b>Each query stays open until the credit or return shows up, with the date I last followed it up.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STOCK -->
+<section id="stock">
+  <div class="wrap">
+    <span class="kicker">Case study 2 · Inventory accuracy</span>
+    <h2>Stocktakes, stock records and sales data</h2>
+    <p class="intro">Ordering is only as good as the stock data behind it. I ran stocktakes in POSperfect, matched physical counts to system on-hand figures, found the cause of each variance and used sales reports to guide reorder quantities.</p>
+
+    <div class="examples">
+      <div class="doc" id="variance">
+        <div class="doc-head"><span class="doc-type">Stocktake variance report · RTD &amp; spirits bays</span><span class="ex-label">Hypothetical example</span></div>
+        <div class="doc-body">
+          <div class="tbl-scroll">
+          <table>
+            <thead><tr><th>SKU</th><th>Product</th><th class="n">System</th><th class="n">Counted</th><th class="n">Variance</th><th>Root cause found</th><th>Fix</th></tr></thead>
+            <tbody>
+              <tr class="flag"><td class="nw">RTD-1182</td><td>Bourbon &amp; Cola 12pk</td><td class="n">3</td><td class="n">14</td><td class="n hl">+11</td><td>Delivery received as 1 carton instead of 12 units</td><td>Corrected receipt; checked unit/pack setup</td></tr>
+              <tr class="flag"><td class="nw">SPR-0417</td><td>Premium Vodka 1L</td><td class="n">22</td><td class="n">20</td><td class="n hl">−2</td><td>Breakage not written off</td><td>Wrote off with photo; added to daily checklist</td></tr>
+              <tr class="flag"><td class="nw">RTD-1290</td><td>Vodka Lime Soda 10pk</td><td class="n">0</td><td class="n">6</td><td class="n hl">+6</td><td>Store transfer not received in system</td><td>Receipted transfer the same day</td></tr>
+              <tr><td class="nw">SPR-0533</td><td>Spiced Rum 700ml</td><td class="n">18</td><td class="n">18</td><td class="n good">0</td><td>–</td><td>–</td></tr>
+              <tr><td class="nw">WIN-2201</td><td>NZ Sauvignon Blanc 750ml</td><td class="n">48</td><td class="n">48</td><td class="n good">0</td><td>–</td><td>–</td></tr>
+            </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="doc-foot"><b>Fix the cause, not just the number</b>Each variance is traced to a process gap, such as a receiving error, an unrecorded breakage or a missed transfer, so it doesn't come back at the next count.</div>
+      </div>
+
+      <div class="examples two-col">
+        <div class="doc">
+          <div class="doc-head"><span class="doc-type">Net variance across stocktakes</span><span class="ex-label">Hypothetical figures</span></div>
+          <div class="doc-body">
+            <div class="bars" role="img" aria-label="Bar chart: net variance units fell from 46 to 31, 18 and 9 across four stocktakes">
+              <div class="bar"><b>46</b><i style="height:100%"></i></div>
+              <div class="bar"><b>31</b><i style="height:67%"></i></div>
+              <div class="bar"><b>18</b><i style="height:39%"></i></div>
+              <div class="bar"><b>9</b><i class="last" style="height:20%"></i></div>
+            </div>
+            <div class="bar-labels"><span>Count 1</span><span>Count 2</span><span>Count 3</span><span>Count 4</span></div>
+          </div>
+          <div class="doc-foot"><b>What I changed between counts</b>Line-by-line invoice checks at receiving, a reorganised stockroom, section-by-section counts and same-day system updates. In my real role discrepancies fell over successive stocktakes. These figures only show the shape of that trend.</div>
+        </div>
+
+        <div class="doc" id="reorder">
+          <div class="doc-head"><span class="doc-type">Reorder quantity review</span><span class="ex-label">Hypothetical example</span></div>
+          <div class="doc-body">
+            <p class="ref">Target: <b>2–4 weeks of cover</b> · Avg weekly sales over the last 8 weeks</p>
+            <div class="tbl-scroll">
+            <table>
+              <thead><tr><th>Product</th><th class="n">On hand</th><th class="n">Wkly sales</th><th class="n">Wks cover</th><th>Reorder qty</th></tr></thead>
+              <tbody>
+                <tr class="warnrow"><td>Premium Vodka 1L</td><td class="n">36</td><td class="n">3</td><td class="n hl">12.0</td><td>Reduce 24 → 12</td></tr>
+                <tr class="warnrow"><td>Spiced Rum 700ml</td><td class="n">18</td><td class="n">2</td><td class="n hl">9.0</td><td>Reduce 12 → 6</td></tr>
+                <tr><td>NZ Sauv Blanc 750ml</td><td class="n">48</td><td class="n">20</td><td class="n good">2.4</td><td>Keep 48</td></tr>
+                <tr class="flag"><td>Bourbon &amp; Cola 12pk</td><td class="n">20</td><td class="n">16</td><td class="n hl">1.3</td><td>Raise 24 → 36</td></tr>
+              </tbody>
+            </table>
+            </div>
+          </div>
+          <div class="doc-foot"><b>Cash in the right stock</b>Slow sellers tie up money and shelf space, while fast sellers run out. Weeks of cover shows which reorder quantities to cut and which to raise.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUPPLIERS -->
+<section class="alt" id="suppliers">
+  <div class="wrap">
+    <span class="kicker">Case study 3 · Supplier communication</span>
+    <h2>Lead times, cut-offs and open orders</h2>
+    <p class="intro">Supplier updates change what you can order and when it arrives. I acted on holiday cut-off changes, limited-batch allocations and shipping confirmations so stock arrived before it was needed, and chased late orders before they became gaps on the shelf.</p>
+
+    <div class="examples">
+      <div class="doc" id="open-orders">
+        <div class="doc-head"><span class="doc-type">Open-order tracker</span><span class="ex-label">Hypothetical example</span></div>
+        <div class="doc-body">
+          <div class="tbl-scroll">
+          <table>
+            <thead><tr><th>PO</th><th>Supplier</th><th>Key lines</th><th>Ordered</th><th>Promised</th><th>Status</th><th>Next action</th></tr></thead>
+            <tbody>
+              <tr><td>4471</td><td>Harbourside Bev.</td><td>RTD restock</td><td>29 Aug</td><td>02 Sep</td><td><span class="pill ok">Delivered</span></td><td>Credit for 4 lines (see tracker)</td></tr>
+              <tr><td>4485</td><td>Southern Cross Dist.</td><td>Whisky range</td><td>01 Sep</td><td>05 Sep</td><td><span class="pill ok">On track</span></td><td>Shipping confirmation received</td></tr>
+              <tr class="flag"><td>4479</td><td>Kauri Wine Co.</td><td>Promo sparkling</td><td>28 Aug</td><td>03 Sep</td><td><span class="pill bad">Late</span></td><td>Chased rep 04 Sep; new ETA 06 Sep</td></tr>
+              <tr class="warnrow"><td>4490</td><td>Coastal Craft Brewing</td><td>Seasonal limited batch</td><td>02 Sep</td><td>TBC</td><td><span class="pill warn">At risk</span></td><td>Allocation capped. Confirm qty or substitute</td></tr>
+            </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="doc-foot"><b>One view of every order in flight</b>Late and at-risk orders are chased before they leave a gap on the shelf or in a promotion. I kept the same kind of tracker for trim and packaging orders at Brandix.</div>
+      </div>
+
+      <div class="examples two-col">
+        <div class="doc">
+          <div class="doc-head"><span class="doc-type">Public holiday order plan</span><span class="ex-label">Hypothetical example</span></div>
+          <div class="doc-body">
+            <p class="ref">Long weekend: <b>Monday public holiday</b>. No deliveries Monday.</p>
+            <div class="tbl-scroll">
+            <table>
+              <thead><tr><th>Supplier</th><th>Usual cut-off</th><th>Holiday cut-off</th><th>Action</th></tr></thead>
+              <tbody>
+                <tr><td>Supplier A (beer &amp; RTD)</td><td>Thu 12pm</td><td class="hl">Wed 12pm</td><td>Order a day early, plus extra RTD cover for the weekend</td></tr>
+                <tr><td>Supplier B (spirits)</td><td>Fri 10am</td><td class="hl">Thu 10am</td><td>Bring order forward</td></tr>
+                <tr><td>Supplier C (wine)</td><td>Tue 3pm</td><td>Tue 3pm</td><td>No change</td></tr>
+              </tbody>
+            </table>
+            </div>
+          </div>
+          <div class="doc-foot"><b>Cut-offs move, so orders move too</b>When suppliers send holiday schedule changes, each order is brought forward so stock lands before the busy weekend, not after it.</div>
+        </div>
+
+        <div class="doc">
+          <div class="doc-head"><span class="doc-type">Range gap → new line</span><span class="ex-label">Hypothetical example</span></div>
+          <div class="doc-body">
+            <ul class="check">
+              <li><span class="mk y">1</span><div><b>Spot the gap</b><small>Customers asked 6 times in 2 weeks for a zero-sugar RTD 10-pack that we didn't stock</small></div></li>
+              <li><span class="mk y">2</span><div><b>Check the data</b><small>Sales report showed the existing zero-sugar 4-pack selling steadily</small></div></li>
+              <li><span class="mk y">3</span><div><b>Take it to the supplier rep</b><small>Proposed ranging the 10-pack and agreed an opening order</small></div></li>
+              <li><span class="mk y">4</span><div><b>Launch &amp; review</b><small>Set up on shelf with the rep, then checked sell-through after 4 weeks</small></div></li>
+            </ul>
+          </div>
+          <div class="doc-foot"><b>From customer request to ranged product</b>At Big Barrel I spotted range gaps that were then ranged, and supported new product launches with supplier representatives.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDIX -->
+<section id="brandix">
+  <div class="wrap">
+    <span class="kicker">Case study 4 · Brandix Apparel Solutions, Sri Lanka (Nov 2023 – Apr 2025)</span>
+    <h2>Approving trim purchase orders in a manufacturing environment</h2>
+    <p class="intro">As a Product Development Merchandiser on brands including Calvin Klein (PVH) and Harper Wilde, I controlled the trim and packaging side of production: labels, hang tags, boxes and pad prints.</p>
+
+    <div class="flow">
+      <div class="step"><b>PO generated in PLM</b><span>The PLM system automatically creates the purchase order and sends it to the merchant and supplier.</span></div>
+      <div class="step key"><b>I cross-check every item</b><span>Every item on the PO is checked line by line against the BOM, costing and approved artwork.</span></div>
+      <div class="step"><b>Confirm for ordering</b><span>Only after my approval can label and hang tag orders proceed to the supplier.</span></div>
+      <div class="step"><b>Follow up to delivery</b><span>I chase lead times, material availability and shipment dates until the order lands.</span></div>
+    </div>
+
+    <div class="two">
+      <div>
+        <ul class="ticks">
+          <li><b>PO verification &amp; approval:</b> approved 50+ PLM-generated trim POs a week. No label or hang tag order proceeded without my sign-off.</li>
+          <li><b>Supplier coordination:</b> kept materials on schedule for 30+ styles, each with bulk orders of 10,000+ pieces, across 10+ label, print, box, tag and packaging suppliers, working from customer-approved supplier lists.</li>
+          <li><b>Cost &amp; terms:</b> compared 2–3 supplier quotations in Excel, flagged prices above target cost and negotiated revised quotes, MOQs, lead times and delivery schedules.</li>
+          <li><b>Order follow-through:</b> kept an open-order tracker, chased late orders, handled supplier returns and credit notes, and reported on supplier performance.</li>
+          <li><b>Data accuracy:</b> created style codes, maintained Bills of Materials (BOMs), built and checked costing sheets and managed critical path calendars in PLM.</li>
+          <li><b>Bottleneck resolution:</b> cleared sample hold-ups with sourcing, procurement, planning and quality teams before bulk production.</li>
+        </ul>
+      </div>
+      <div class="side-card">
+        <h3>Why the examples are recreated</h3>
+        <p>Tech packs, artwork, BOMs and cost sheets belong to Brandix and its brand customers and are covered by confidentiality. The examples below use invented styles, suppliers and prices to show the same checks. I'm happy to walk through how I used PLM, BOMs and quotation comparisons in an interview.</p>
+      </div>
+    </div>
+
+    <h3 class="sub">Worked examples</h3>
+    <p class="subintro">Three checks I did all the time: approving a PO, choosing between quotes and reviewing supplier performance.</p>
+
+    <div class="examples">
+      <div class="examples two-col">
+        <div class="doc" id="po-check">
+          <div class="doc-head"><span class="doc-type">Trim PO cross-check</span><span class="ex-label">Hypothetical example</span></div>
+          <div class="doc-body">
+            <p class="ref"><b>PO TR-55810</b> · Style BX-2291 (bralette) · Bulk order 10,000 pcs, sizes XS–XL</p>
+            <ul class="check">
+              <li><span class="mk y">✓</span><div><b>Care label qty: 10,400</b><small>BOM: 1 per piece × 10,000 + 4% allowance = 10,400</small></div></li>
+              <li><span class="mk x">✗</span><div><b>Size labels: S–XL only</b><small>Style is graded XS–XL, so the XS size label is missing from the PO</small></div></li>
+              <li><span class="mk x">✗</span><div><b>Hang tag price: USD 0.042</b><small>Approved costing is USD 0.038, so the PO is above the agreed price</small></div></li>
+              <li><span class="mk x">✗</span><div><b>Barcode sticker artwork: v2</b><small>Customer approved v3, so ordering v2 would mean reprinting</small></div></li>
+              <li><span class="mk y">✓</span><div><b>Polybag: spec and qty match BOM</b><small>Supplier on the customer-approved list</small></div></li>
+            </ul>
+          </div>
+          <div class="doc-foot"><b>Held, corrected, then approved</b>Three errors were sent back to the merchant before anything was ordered. Catching them at PO stage costs nothing, but catching them after printing means reprints and production delays.</div>
+        </div>
+
+        <div class="doc" id="quotes">
+          <div class="doc-head"><span class="doc-type">Quotation comparison · woven label</span><span class="ex-label">Hypothetical example</span></div>
+          <div class="doc-body">
+            <p class="ref">Requirement: <b>10,400 pcs</b> · Target cost <b>USD 0.040</b> · Needed on site in 14 days</p>
+            <div class="tbl-scroll">
+            <table>
+              <thead><tr><th>Supplier</th><th class="n">Unit</th><th class="n">MOQ</th><th class="n">Lead time</th><th class="n">Order value</th></tr></thead>
+              <tbody>
+                <tr><td>Label Co. A</td><td class="n hl">0.046</td><td class="n">5,000</td><td class="n">14 days</td><td class="n">$478.40</td></tr>
+                <tr class="warnrow"><td>Label Co. B (first quote)</td><td class="n">0.041</td><td class="n">10,000</td><td class="n">10 days</td><td class="n">$426.40</td></tr>
+                <tr><td>Label Co. C</td><td class="n good">0.039</td><td class="n hl">20,000</td><td class="n hl">21 days</td><td class="n">$780.00</td></tr>
+                <tr class="total"><td>Label Co. B (negotiated)</td><td class="n">0.040</td><td class="n">10,000</td><td class="n">10 days</td><td class="n">$416.00</td></tr>
+              </tbody>
+            </table>
+            </div>
+          </div>
+          <div class="doc-foot"><b>Cheapest unit price ≠ best buy</b>Supplier C has the lowest unit price, but its MOQ forces 9,600 extra labels and it misses the deadline. Supplier B meets the date, and I negotiated it down to target cost.</div>
+        </div>
+      </div>
+
+      <div class="doc">
+        <div class="doc-head"><span class="doc-type">Quarterly supplier performance summary</span><span class="ex-label">Hypothetical example</span></div>
+        <div class="doc-body">
+          <div class="tbl-scroll">
+          <table>
+            <thead><tr><th>Supplier</th><th>Category</th><th class="n">POs</th><th class="n">On time</th><th class="n">In full</th><th>Issues this quarter</th><th>Action</th></tr></thead>
+            <tbody>
+              <tr><td>Label Co. B</td><td>Woven &amp; care labels</td><td class="n">42</td><td class="n good">95%</td><td class="n good">100%</td><td>2 shipments 1 day late</td><td><span class="pill ok">Keep</span></td></tr>
+              <tr><td>PrintTag Ltd</td><td>Hang tags &amp; stickers</td><td class="n">35</td><td class="n">91%</td><td class="n">97%</td><td>1 short shipment (credited)</td><td><span class="pill ok">Keep</span></td></tr>
+              <tr class="flag"><td>BoxPack Pvt</td><td>Gift boxes</td><td class="n">28</td><td class="n hl">82%</td><td class="n">96%</td><td>5 late, 2 held up bulk packing</td><td><span class="pill bad">Review lead times</span></td></tr>
+              <tr><td>PolyFlex</td><td>Polybags</td><td class="n">24</td><td class="n good">100%</td><td class="n good">100%</td><td>None</td><td><span class="pill ok">Keep</span></td></tr>
+            </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="doc-foot"><b>Data for the supplier conversation</b>On-time and in-full rates show which supplier is putting production at risk, so lead times and buffers can be renegotiated with evidence.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORECAST & BUY PLAN -->
+<section class="alt" id="buyplan">
+  <div class="wrap">
+    <span class="kicker">Case study 5 · Independent project · Excel</span>
+    <h2>Forecasting demand and planning the buy for a 15-SKU range</h2>
+    <p class="intro">Using two years of real sales data from a UK online homewares retailer, I forecast demand for a 15-SKU dining range, tested four forecasting methods against actual sales and built a six-month buy plan within an open-to-buy budget.</p>
+
+    <div class="flow">
+      <div class="step"><b>Clean the data</b><span>1.07M transaction rows cleaned in Power Query into 15 SKUs × 24 months of unit sales.</span></div>
+      <div class="step"><b>Read the trend</b><span>Year-on-year change by SKU and colour, plus the monthly sales pattern across the year.</span></div>
+      <div class="step"><b>Test the forecasts</b><span>Forecast every month of year 2 using only year 1 data, then measured error and bias against actual sales.</span></div>
+      <div class="step key"><b>Plan the buy</b><span>Safety stock, MOQ and case-pack rounding, then buyer overrides within the open-to-buy budget.</span></div>
+    </div>
+
+    <div class="findings">
+      <div class="finding"><b class="neg">−26%</b><span>Range sales fell</span><small>13 of the 15 lines sold fewer units in year 2 than in year 1.</small></div>
+      <div class="finding"><b>No peak</b><span>No Christmas spike</span><small>Sep, Oct and Dec were the weakest months, because wholesale customers buy ahead.</small></div>
+      <div class="finding"><b class="neg">−50%</b><span>Top seller halved</span><small>Set of 5 lidded glass bowls, the range's biggest line.</small></div>
+      <div class="finding"><b>Blue held</b><span>Colour mattered</span><small>Blue bowl −8% and blue cup −12%, while pink and green plates fell 33–36%.</small></div>
+    </div>
+
+    <div class="examples">
+      <div class="examples two-col">
+        <div class="doc">
+          <div class="doc-head"><span class="doc-type">Forecast backtest · error by method</span><span class="ex-label real">Public data</span></div>
+          <div class="doc-body">
+            <div class="bars" role="img" aria-label="Bar chart of forecast error (MAPE): naïve last year 57%, 12-month average 50%, seasonal 42%, 3-month average 32%">
+              <div class="bar"><b>57%</b><i style="height:100%"></i></div>
+              <div class="bar"><b>50%</b><i style="height:88%"></i></div>
+              <div class="bar"><b>42%</b><i style="height:74%"></i></div>
+              <div class="bar"><b>32%</b><i class="best" style="height:56%"></i></div>
+            </div>
+            <div class="bar-labels"><span>Naïve (last year)</span><span>12-month avg</span><span>Seasonal</span><span>3-month avg</span></div>
+            <div class="tbl-scroll" style="margin-top:18px">
+            <table>
+              <thead><tr><th>Method</th><th class="n">Error (MAPE)</th><th class="n">Bias</th></tr></thead>
+              <tbody>
+                <tr class="bestrow"><td>3-month average</td><td class="n good">32%</td><td class="n">+12%</td></tr>
+                <tr><td>Seasonal</td><td class="n">42%</td><td class="n">+12%</td></tr>
+                <tr><td>12-month average</td><td class="n">50%</td><td class="n hl">+36%</td></tr>
+                <tr><td>Naïve (same month last year)</td><td class="n">57%</td><td class="n hl">+36%</td></tr>
+              </tbody>
+            </table>
+            </div>
+            <p class="ref" style="margin:10px 0 0">MAPE = average % error (lower is better). Bias = how far forecasts ran over (+) or under (−) actual sales.</p>
+          </div>
+          <div class="doc-foot"><b>A simple 3-month average beat the seasonal model</b>Every method over-forecast, so the plan buys shallow up front and holds budget back to re-order whatever sells.</div>
+        </div>
+
+        <div class="doc">
+          <div class="doc-head"><span class="doc-type">Buyer overrides · system vs final buy</span><span class="ex-label real">Public data</span></div>
+          <div class="doc-body">
+            <p class="ref">The model's suggested quantities were the starting point. I changed <b>3 of 15 SKUs</b> where the numbers didn't reflect what was happening.</p>
+            <div class="tbl-scroll">
+            <table>
+              <thead><tr><th>SKU</th><th class="n">System</th><th class="n">Final</th><th class="n">Change</th><th>Why</th></tr></thead>
+              <tbody>
+                <tr class="flag"><td>Blue spotty plate</td><td class="n">432</td><td class="n">48</td><td class="n hl">−384</td><td>Sales collapsed to 4 a month, so buy the MOQ only</td></tr>
+                <tr class="warnrow"><td>Small glass sundae dish</td><td class="n">240</td><td class="n">96</td><td class="n hl">−144</td><td>Growing but unpredictable, so a test buy</td></tr>
+                <tr class="warnrow"><td>Green spotty plate</td><td class="n">252</td><td class="n">180</td><td class="n hl">−72</td><td>Weakest colour in the range (−36%)</td></tr>
+                <tr class="total"><td>All 15 SKUs</td><td class="n">11,580</td><td class="n">10,980</td><td class="n">−600</td><td>6% less at cost</td></tr>
+              </tbody>
+            </table>
+            </div>
+          </div>
+          <div class="doc-foot"><b>Judgement on top of the model</b>A forecast can't see that a line has stalled or that a new one is still unproven. Cutting these three saved 600 units of stock the range was unlikely to sell.</div>
+        </div>
+      </div>
+
+      <div class="examples two-col">
+        <div class="doc">
+          <div class="doc-head"><span class="doc-type">Open-to-buy · Dec 2011 – May 2012</span><span class="ex-label">Illustrative NZ$</span></div>
+          <div class="doc-body">
+            <p class="otb-total"><b>NZ$29,710</b>Six-month open-to-buy budget, at cost</p>
+            <div class="otb-bar" role="img" aria-label="Open-to-buy split: 59% committed in this buy, 41% held back">
+              <i class="spent" style="width:59%">This buy 59%</i>
+              <i class="held" style="width:41%">Held 41%</i>
+            </div>
+            <div class="otb-keys">
+              <div><b>NZ$17,447</b><span>committed in this buy</span></div>
+              <div><b>NZ$12,262</b><span>held back to chase winners</span></div>
+              <div><b>10,980</b><span>units in the final buy</span></div>
+            </div>
+          </div>
+          <div class="doc-foot"><b>Don't spend the whole budget up front</b>Because every forecast ran high, 41% of the budget stays open to top up the lines that actually sell, instead of being locked into stock that might not.</div>
+        </div>
+
+        <div class="doc">
+          <div class="doc-head"><span class="doc-type">Range action plan</span><span class="ex-label real">Public data</span></div>
+          <div class="doc-body">
+            <ul class="plan">
+              <li><span class="pill bad">Cut</span><div><b>Reduce the weak lines</b><small>Pink and green plates and the Vintage red mug</small></div></li>
+              <li><span class="pill ok">Protect</span><div><b>Keep depth where it sells</b><small>The blue colourway and the bowls</small></div></li>
+              <li><span class="pill info">Chase</span><div><b>Use the 41% held back</b><small>Top up any line that sells ahead of forecast</small></div></li>
+              <li><span class="pill warn">Investigate</span><div><b>Find out why the top seller halved</b><small>Check whether a large customer stopped buying the lidded glass bowls</small></div></li>
+            </ul>
+          </div>
+          <div class="doc-foot"><b>Buy shallow, protect what works, chase winners</b>The plan turns the numbers into four clear actions a buying team can act on and review.</div>
+        </div>
+      </div>
+    </div>
+
+    <p class="assume">Source: UCI Online Retail II (CC BY 4.0), a UK online homewares retailer, Dec 2009 – Nov 2011. Assumptions: 3-month lead time, 95% service level, case pack 12, MOQ 48, cost = 50% of retail price, £1 = NZ$2.30. Dollar figures are illustrative.</p>
+    <div class="see-work">
+      <a class="btn primary" href="https://docs.google.com/spreadsheets/d/1tJ3_dw3Kaor0We-g9Akxq18MD5hFPY9l/edit?usp=sharing" target="_blank" rel="noopener">See the working: Excel buy-plan model</a>
+      <span>Forecasts, safety stock, MOQ rounding and the open-to-buy calculation</span>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="wrap">
+    <span class="kicker">Qualifications</span>
+    <h2>Procurement theory to back the practice</h2>
+    <div class="edu">
+      <div class="card">
+        <h3>Master of Digital Business (Level 9)</h3>
+        <small>Eastern Institute of Technology (EIT), NZ · Completed Sept 2026</small>
+        <p style="margin-top:10px">Includes Strategic Procurement, Partnerships and Outsourcing.</p>
+      </div>
+      <div class="card">
+        <h3>Airbus SE – Strategic Procurement Report</h3>
+        <small>Master's coursework</small>
+        <p style="margin-top:10px">Evaluated procurement management, supplier selection, contracting and negotiation, and information asymmetry in supplier relationships.</p>
+      </div>
+      <div class="card">
+        <h3>Kmart NZ – Procurement &amp; Supply Chain</h3>
+        <small>Master's coursework</small>
+        <p style="margin-top:10px">Assessed digital transformation in procurement using the Kraljic Matrix, Transaction Cost Theory and the Resource-Based View.</p>
+      </div>
+      <div class="card">
+        <h3>Bachelor of Management (Hons), First Class</h3>
+        <small>CINEC Campus, Sri Lanka · GPA 3.88/4.00</small>
+        <p style="margin-top:10px">Retail Marketing and Branding. Quantitative research on 315 survey responses, with a regression model explaining 78% of variation in export performance.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Let's talk about your order backlog.</h2>
+    <p style="max-width:680px">Available immediately for temporary or permanent buyer, purchasing and supply coordination roles in Auckland, including 5 days onsite.</p>
+    <div class="cta" style="margin-top:20px">
+      <a class="btn primary" href="mailto:pragathidadigamuwa15@gmail.com">pragathidadigamuwa15@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/pragathi-dadigamuwa" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p style="margin-top:28px;font-size:13px;color:#9FB4BF">All documents marked "Hypothetical example" are recreated for this portfolio. Supplier names, products, PO numbers, prices and figures are invented to show my method and don't come from any employer's records. The roles, responsibilities and outcomes described in the text are my own. The forecast &amp; buy plan project uses the public UCI Online Retail II dataset (CC BY 4.0); its dollar figures are illustrative.</p>
+  </div>
+</footer>
+
+</body>
+</html>
